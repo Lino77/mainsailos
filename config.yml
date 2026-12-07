@@ -119,7 +119,6 @@
 
 - name: armbian-btt_cb1-trixie
   type: armbian
-  build_only: True
   img_download_url: "https://github.com/mainsail-crew/armbian-builds/releases/latest/download/armbian-bigtreetech_cb1_trixie.img.xz"
   img_hash_url: "https://github.com/mainsail-crew/armbian-builds/releases/latest/download/armbian-bigtreetech_cb1_trixie.img.xz.sha256"
   env:
@@ -135,3 +134,21 @@
     icon: "https://os.mainsail.xyz/rpi-imager.png"
     devices:
       - "btt_cb1-64bit"
+
+      name: armbian-btt_cb2-trixie
+  type: armbian
+  img_download_url: "https://github.com/Lino77/armbian-builds/releases/latest/download/armbian-bigtreetech_cb2_trixie.img.xz"
+  img_hash_url: "https://github.com/Lino77/armbian-builds/releases/latest/download/armbian-bigtreetech_cb2_trixie.img.xz.sha256"
+  env:
+    ARCH: arm64
+    DISTRO: armbian
+    IMAGE_ENLARGEROOT: 5000
+    MOUNT_PROC: 1
+    MOUNT_SYS: 1
+    INIT_FORMAT: cloudinit
+  rpi_json:
+    name: "MainsailOS $VERSION$ - BigTreeTech CB2 (64-bit)"
+    description: "A port of Armbian with preinstalled Klipper/Moonraker/Mainsail for 3D printers"
+    icon: "https://os.mainsail.xyz/rpi-imager.png"
+    devices:
+      - "btt_cb2-64bit"
